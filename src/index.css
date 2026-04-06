@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Calibri', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #FFFFFF;
+  color: #1A2B23;
+}
+
+button {
+  font-family: 'Calibri', 'Segoe UI', sans-serif;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input, select, textarea {
+  font-family: 'Calibri', 'Segoe UI', sans-serif;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #004D3D !important;
+  box-shadow: 0 0 0 2px #E6F0ED;
+}
+
+::selection {
+  background-color: #E6F0ED;
+  color: #004D3D;
+}
